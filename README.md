@@ -1,5 +1,7 @@
 # 🏰 MUD
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-mud&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-mud&ref=main&action=edit)
+
 Multiplayer text adventure with AI dungeon master.
 
 ## Features
